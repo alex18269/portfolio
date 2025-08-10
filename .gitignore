@@ -1,0 +1,40 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_convert/
+*.nbconvert/
+
+# Data (avoid heavy or sensitive)
+data/raw/
+*.csv.zip
+*.parquet.snappy
+
+# BI / Reports (keep via LFS or exports)
+dashboards/*.pbix
+dashboards/*.pbit
+dashboards/*.twbx
+dashboards/*.hyper
+dashboards/*.twb
+
+# Node / web
+node_modules/
+
+# VS Code
+.vscode/
+.code-workspace
+
+# OS temporary
+*.tmp
+*.log
